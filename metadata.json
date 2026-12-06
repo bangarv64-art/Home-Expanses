@@ -1,0 +1,6 @@
+{
+  "name": "Ghar Hisob",
+  "description": "100% offline bilingual (Marathi + English) Home Expense & Room Rent Tracker with electricity meter calculator, UPI receipt photo log, WhatsApp sharing, PDF statement, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
